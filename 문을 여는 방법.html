@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>문을 여는 방법 — 은둔·고립 청년</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ===================== INTRO: hourglass ===================== -->
+<div id="intro">
+  <button id="skipIntro">건너뛰기 →</button>
+
+  <div id="hourStage">
+    <svg id="hourglass" viewBox="0 0 220 360" xmlns="http://www.w3.org/2000/svg" aria-label="모래시계">
+      <defs>
+        <clipPath id="clipTop"><path d="M52,30 L168,30 L114,176 L106,176 Z"/></clipPath>
+        <clipPath id="clipBot"><path d="M106,184 L114,184 L168,330 L52,330 Z"/></clipPath>
+      </defs>
+      <rect class="frame-wood" x="40" y="14" width="140" height="14" rx="4"/>
+      <rect class="frame-wood" x="40" y="332" width="140" height="14" rx="4"/>
+      <rect class="frame-wood" x="45" y="26" width="6" height="308" rx="3"/>
+      <rect class="frame-wood" x="169" y="26" width="6" height="308" rx="3"/>
+      <path class="glass-body" d="M52,30 L168,30 L114,176 L106,176 Z"/>
+      <path class="glass-body" d="M106,184 L114,184 L168,330 L52,330 Z"/>
+      <g clip-path="url(#clipTop)"><rect id="sandTop" x="40" y="30" width="140" height="146"/></g>
+      <g clip-path="url(#clipBot)"><rect id="sandBottom" x="40" y="330" width="140" height="0"/></g>
+      <rect id="sandStream" x="108" y="176" width="4" height="0" opacity="0"/>
+    </svg>
+    <div>
+      <div class="intro-cap">모래가 다 내려갈 때까지</div>
+      <div class="intro-sub">기다리는 중</div>
+    </div>
+  </div>
+</div>
+
+<div id="progress"></div>
+
+<!-- ===================== MAIN ===================== -->
+<main id="main">
+
+  <!-- SEC 0 — Hook -->
+  <section class="section" id="sec0" data-screen-label="00 진입">
+    <div class="hero-kicker reveal">문을 여는 방법</div>
+    <div class="hero-copy reveal d1">어떤 문은,<br/><span class="em">아주 오랫동안</span> 열리지 않고 있습니다.</div>
+    <div class="scroll-cue reveal d2">↓
+스크롤하며 진행해보세요. </div>
+  </section>
+
+  <!-- SEC 1 — 숫자로 보는 현실 -->
+  <section class="section band" id="sec1" data-screen-label="01 현실">
+    <div class="eyebrow reveal"><span class="num">01</span><span class="lbl">숫자로 보는 현실</span></div>
+    <h2 class="title reveal"><em>은둔 고립 청년</em>,<br/>드문 일이 아닙니다</h2>
+    <div class="stat-row reveal d1">
+      <span class="stat-huge" data-count="5.2" data-dec="1" data-suffix="%" aria-label="전체 청년의 5.2퍼센트">0%</span>
+    </div>
+    <p class="body reveal d1">2024년 「청년의 삶 실태조사」 기준, 전체 청년 중 고립·은둔 청년의 비율입니다. 2022년과 비교하면 <b>2년 만에 약 두 배</b>로 늘었습니다.</p>
+    <div class="copy-line med reveal d2">우리 주변에도, 보이지 않을 뿐 분명히 있습니다.</div>
+  </section>
+
+  <!-- SEC 2 — 정의 -->
+  <section class="section" id="sec2" data-screen-label="02 정의">
+    <div class="eyebrow reveal"><span class="num">02</span><span class="lbl">은둔·고립 청년이란</span></div>
+    <h2 class="title reveal">단순히 '밖을 나가지 않는 사람’이 아닙니다</h2>
+    <p class="body reveal d1">한국보건사회연구원이 조사한 「청년의 고립·은둔 실태조사」에 따르면 은둔 고립 청년은  
+1) 타인과 유의미한 사회적 관계가 부족하고, 
+2) 사회 활동이 현저히 줄어 취약하지만, 
+3) 도움을 받을 지지체계마저 없는 청년을 말합니다.</p>
+    <div class="tbl-wrap reveal d2">
+      <table class="tbl">
+        <thead><tr><th>구분</th><th>경제활동 지표</th><th>사회관계 지표</th><th>외출 지표</th></tr></thead>
+        <tbody>
+          <tr><td>니트 청년</td><td class="yes">경제활동 없음</td><td class="no">미고려</td><td class="no">미고려</td></tr>
+          <tr><td>고립 청년</td><td class="no">미고려</td><td class="yes">사회 관계자본 부족·결핍</td><td class="yes">외출 낮거나 없음</td></tr>
+          <tr><td>은둔 청년</td><td class="no">미고려</td><td class="yes">사회 관계자본 결핍</td><td class="yes">외출 없음</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="copy-line reveal d2" style="color: rgb(0, 0, 0); margin: 42px 0px 0px; width: 640px">은둔·고립은 일을 하지 않거나 외출을 하지 않는 것이 아닙니다. <b style="color: rgb(154, 84, 27);">‘관계와 지지가 끊긴 상태’</b>입니다.</div>
+  </section>
+
+  <!-- SEC 3 — 원인 -->
+  <section class="section band" id="sec3" data-screen-label="03 원인">
+    <div class="eyebrow reveal"><span class="num">03</span><span class="lbl">왜 멈추게 되었나</span></div>
+    <h2 class="title reveal">은둔은 한 가지 이유로 시작되지 않습니다. </h2>
+    <p class="note reveal d1" style="margin-bottom:8px;">※ 이하 03·04의 비율 수치는 서울시 「고립·은둔 청년 실태조사」의 고립·은둔군(486명)을 대상으로 한 조사 결과입니다.</p>
+    <div class="chart-card reveal d1"
+         data-bars='[{"k":"실직하거나 취업에 어려움을 겪어서","v":45.5},{"k":"심리적·정신적 어려움(우울·불안·공황·대인기피 등)","v":40.9},{"k":"인간관계를 맺는 것이 어려워서","v":40.3},{"k":"집 밖에 나가는 것이 귀찮아서","v":39.9},{"k":"학교·사회생활이 어렵거나 무의미해서","v":30.7},{"k":"따돌림·괴롭힘·폭력 등을 경험해서","v":21.0},{"k":"학업 중단 혹은 진학 실패로 인해","v":19.5},{"k":"가족과 갈등이 있어서","v":19.3},{"k":"가정 문제(가정폭력·학대·이혼 등)로 인해","v":16.3},{"k":"신체적 질병·지병 때문에","v":11.7},{"k":"기타","v":2.7}]'>
+      <div class="chart-head">
+        <span class="chart-title">고립·은둔 계기</span>
+        <span class="chip">복수응답 · 486명 · 1인당 평균 약 2.9개</span>
+      </div>
+    </div>
+    <div class="copy-line reveal d2">마음의 어려움, 관계의 단절, 사회에서의 실패 경험이 겹치며 은둔은 점점 깊어질 수 있습니다.</div>
+  </section>
+
+  <!-- SEC 4 — 은둔 극복 시도 (의지 + 시도 + 재고립 통합) -->
+  <section class="section" id="sec4" data-screen-label="04 극복 시도">
+    <div class="eyebrow reveal"><span class="num">04</span><span class="lbl">은둔 극복 시도</span></div>
+    <h2 class="title reveal">많은 이들이 저마다의 방법으로 극복을 시도합니다</h2>
+    <p class="body reveal d1">은둔과 고립은 ‘벗어날 의지가 없는 상태’가 아닙니다.<br/>많은 청년들은 밖으로 나가기 위해 저마다의 방식으로 시도합니다. 그러나 그 시도는 때로 주변의 미숙한 반응과 반복된 실패의 기억 속에서 더 이어지지 못합니다.</p>
+    <div class="quote-block reveal d2">
+      <p class="q">“처음엔 제가 뭘 시도한 적도 없다고 생각했어요. 그냥 포기하고 있었다고요. 근데 생각해보니까 한 번은 있었어요. 은둔한 지 2년쯤 됐을 때, 너무 답답해서 ‘나 이제 나와서 살아보겠다’고 말한 적이 있어요. 저한테는 그게 거의 살려달라는 말이었던 것 같아요. 그런데 돌아온 반응이 너무 안 좋았고, 저는 그대로 주저앉아서 울었어요.”</p>
+      <p class="by">— 당사자 A</p>
+    </div>
+
+    <div class="chart-card reveal d1">
+      <div class="chart-head">
+        <span class="chart-title">은둔·고립에서 벗어나고 싶다고 느낀 적 있다</span>
+        <span class="chip single">단일응답</span>
+      </div>
+      <div class="split" data-pct="55.7">
+        <div class="a">있다 55.7%</div>
+        <div class="b">없다 44.3%</div>
+      </div>
+    </div>
+<div class="chart-card reveal d1"
+         data-donut='[{"k":"취미활동을 했다","v":31.1},{"k":"일이나 공부를 시작했다","v":22.0},{"k":"병원에서 진단 및 치료를 받았다","v":15.4},{"k":"심리 상담을 받았다","v":10.2},{"k":"관련 지원 기관의 도움을 받았다","v":9.8},{"k":"기타","v":7.9},{"k":"비슷한 상황의 사람들과 만남을 가졌다","v":3.5}]'
+         data-donut-center='가장 많은 시도|31.1%'>
+      <div class="chart-head">
+        <span class="chart-title">벗어나기 위한 시도 방법</span>
+        <span class="chip single">단일응답 · 100%</span>
+      </div>
+    </div>
+    <div class="copy-line reveal d2">누구는 일과 공부로, 누구는 취미로, 누구는 병원 문을 두드리며 — 저마다의 방식으로 애썼습니다.</div>
+
+    <div class="copy-line big reveal">그러나 다시 닫히는 문</div>
+    <div class="stat-row reveal d1">
+      <span class="stat-huge" data-count="62.8" data-dec="1" data-suffix="%" aria-label="62.8퍼센트">0%</span>
+    </div>
+    <p class="body reveal d1">과거에도 고립 생활을 한 적이 있다고 답한 비율입니다. 과반수 이상이 재고립을 겪고 있었습니다.</p>
+    <div class="chart-card reveal d2"
+         data-bars='[{"k":"별로 효과가 없었다","v":27.2,"alt":true},{"k":"돈이나 시간 등이 부족해서 계속할 수 없었다","v":26.5,"alt":true},{"k":"힘들고 지쳐서 계속할 수 없었다","v":20.6,"alt":true},{"k":"효과가 있었지만 오래가지 않았다","v":16.9,"alt":true},{"k":"효과가 있었지만 다른 이유로 다시 돌아왔다","v":8.8,"alt":true}]'>
+      <div class="chart-head">
+        <span class="chart-title">시도가 실패한 이유</span>
+        <span class="chip single">단일응답 · 100%</span>
+      </div>
+    </div>
+    <div class="copy-line no-rule reveal d2">극복을 시도했던 청년 중 <b>64.7%</b>는 그 시도가 오래 이어지지 못했다고 답했습니다.<br/>이 숫자는 그들이 노력하지 않았다는 뜻이 아니라, 자신에게 맞는 회복의 방법을 아직 찾지 못하고 있다는 신호에 가깝습니다.</div>
+  </section>
+
+  <!-- SEC 7 — 사회적 낙인 -->
+  <section class="section band-3" id="sec7" data-screen-label="05 시선">
+    <div class="eyebrow reveal"><span class="num">05</span><span class="lbl">은둔·고립 청년에 대한 사회적 시선</span></div>
+    <h2 class="title reveal">우리는 무심코 그 고통을 ‘나약함’으로 읽어온 건 아닐까요?</h2>
+    <p class="yt-caption reveal d1">실제 보도 영상에 달린 반응을 바탕으로 재구성한 예시입니다. 누군가의 멈춤은 이렇게 손쉽게 ‘게으름’으로 치부됩니다.</p>
+    <div class="yt-clip reveal d1">
+      <div class="yt-head">
+        <span class="yt-badge"><span class="tri"></span>영상 댓글</span>
+        <div class="yt-info">
+          <div class="yt-title">‘쉬었음’이 은둔으로… 청년 고립의 대가 연 5조 원 이상</div>
+          <div class="yt-meta">EBS뉴스 · 2026.02.06</div>
+        </div>
+      </div>
+      <ul class="yt-comments">
+        <li class="yt-c"><span class="yt-av"></span><p class="yt-text">징징거릴 시간에 좀 나가라. 뭘 해주길 바라지 말고 좀 해라. 하고 싶은 거 하지 말고 해야 될 것부터 해라.</p></li>
+        <li class="yt-c"><span class="yt-av"></span><p class="yt-text">힘든 건 안 하려고 하고, 상처받으면… 회복탄력성이 없으니까.</p></li>
+        <li class="yt-c"><span class="yt-av"></span><p class="yt-text">‘내 자식 건드리지 마’로 키운 부모들의 업보죠.</p></li>
+      </ul>
+    </div>
+    <div class="quote-block reveal d2">
+      <p class="q">“주변에서 그런 말을 많이 들었어요. ‘의지가 나약해서’라고. ‘다른 사람도 힘든데 네가 못 나오는 게 말이 되냐’ 하면서 몰아가는 게 있었어요. 방 안에 들어가 있으면 ‘잘 다니던 회사 왜 그만뒀냐’는 말을 들었습니다.”</p>
+      <p class="by">— 당사자 B</p>
+    </div>
+    <div class="quote-block reveal d2">
+      <p class="q">“은둔·고립 당사자는 모두가 절뚝거리며 뛰고 있는 트랙 위에서, 아예 주저앉아 버린 사람입니다. 다들 여유가 없으니까 ‘나도 힘든데 너는 왜?’라는 생각을 하게 되는 것 같아요.”</p>
+      <p class="by">— 안무서운회사 유승규 대표</p>
+    </div>
+    <p class="big-statement reveal d2">이들에게 당장 필요한 건<br/>스펙도, 일자리도, 능력도 아닙니다.<br/><em>회복에 필요한 시간</em>입니다.</p>
+  </section>
+
+  <!-- SEC 8 — 결론 -->
+  <section class="section" id="sec8" data-screen-label="06 결론">
+    <div class="eyebrow reveal"><span class="num">06</span><span class="lbl">우리가 하고 싶었던 말</span></div>
+    <svg class="mini-hour reveal" viewBox="0 0 64 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="6" y="2" width="52" height="7" rx="2.5" fill="var(--wood)"/>
+      <rect x="6" y="87" width="52" height="7" rx="2.5" fill="var(--wood)"/>
+      <rect x="10" y="9" width="2.4" height="78" rx="1.2" fill="var(--wood-dk)" opacity="0.45"/>
+      <rect x="51.6" y="9" width="2.4" height="78" rx="1.2" fill="var(--wood-dk)" opacity="0.45"/>
+      <path d="M14 11 L50 11 L33 47 L31 47 Z" fill="none" stroke="var(--wood-dk)" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M31 49 L33 49 L50 85 L14 85 Z" fill="none" stroke="var(--wood-dk)" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M31 49 L33 49 L48.6 84 L15.4 84 Z" fill="var(--point)"/>
+      <path d="M28 41 L36 41 L33 47 L31 47 Z" fill="var(--point)" opacity="0.55"/>
+    </svg>
+    <p class="concl-lead-q reveal">그렇다면 우리는 은둔·고립 청년의 곁에서 <em>어떤 태도</em>를 가져야 할까요?</p>
+    <div class="concl">
+      <p class="lead reveal d1">우리는 언제부터인가 계속해서 쓸모를 증명해야 한다고 배워왔습니다.<br/>잘 버티는 사람, 빨리 일어나는 사람, 다시 사회로 돌아가는 사람만이 괜찮은 사람처럼 여겨지는 동안, 누군가의 멈춤은 쉽게 ‘나약함’으로 읽혔습니다.</p>
+      <p class="reveal d1">하지만 은둔과 고립은 멀리 있는 이야기가 아닙니다.<br/>어쩌면 우리 곁의 누군가가, 혹은 언젠가의 우리가, 문 앞에서 오래 멈춰 있었을지도 모릅니다.</p>
+      <p class="reveal d2">그때 필요한 것은 문을 억지로 여는 일이 아닙니다.<br/>왜 아직 나오지 못하냐고 묻는 일도 아닙니다.<br/>그 사람이 다시 움직일 수 있을 만큼의 시간을 인정하고, 그 시간이 아무것도 아닌 시간이 아니라고 믿어주는 태도입니다.</p>
+      <p class="reveal d2">극복에는 정해진 공식이 없습니다.<br/>〈문을 여는 방법〉이라는 설명서를 아무리 따라 해도 문이 열리지 않았던 것처럼요.</p>
+      <p class="reveal d2 turn">문은 우연히 발견한 모래시계를 뒤집었을 때 비로소 열렸습니다.</p>
+      <p class="reveal d3">회복도 그렇게 찾아올 때가 있습니다.<br/>언제 시작될지, 어디서 시작될지 정확히 알 수는 없습니다.<br/>다만 모래시계가 흐르기 위해서는, 누군가 그것을 알아보고 뒤집어야 합니다.</p>
+      <p class="reveal d3">우리가 해야 할 일은 문을 계속 두드리는 것만이 아닙니다.<br/>그 앞에 머물러 있던 시간을 이해하려 애쓰는 것.<br/>그가 다시 움직일 수 있는 순간을 놓치지 않도록 곁에서 준비하고 있는 것.<br/>그렇게 기다리는 일 역시, 하나의 도움이 될 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- SEC 9 — 닫는 말 / 안내 -->
+  <section class="section section--wide" id="sec9" data-screen-label="07 안내">
+    <div class="org-mark reveal">
+      <div class="glyph"></div>
+      <div class="name">문을 여는 방법<small>은둔·고립 청년과 함께</small></div>
+    </div>
+    <div class="eyebrow reveal"><span class="num">07</span><span class="lbl">닫는 말</span></div>
+    <h2 class="title reveal">문은, 함께 기다릴 때 열립니다</h2>
+    <div class="info-grid">
+      <div class="info-card reveal d1"><div class="k">작품 소개</div><div class="v">〈문을 여는 방법〉은 은둔·고립 청년이 머무는 시간을 모래시계와 문이라는 장치로 풀어낸 인터랙티브 작품입니다. 관람은 첫 화면의 문을 여는 것으로 시작됩니다.</div></div>
+      <div class="info-card reveal d1"><div class="k">도움이 필요하다면</div><div class="v">혼자 견디지 않아도 됩니다.<br/>· 정신건강 위기상담 <b>1577-0199</b> (24시간)<br/>· 보건복지상담센터 <b>129</b><br/><a href="https://www.129.go.kr" target="_blank" rel="noopener">상담 안내 바로가기 →</a></div></div>
+      <div class="info-card reveal d2"><div class="k">제작</div><div class="v">기획·제작 〈문을 여는 방법〉 팀. 전시명·일정·주최 등 세부 정보는 별도 안내됩니다.</div></div>
+    </div>
+    <div class="cta-row reveal d2">
+      <a class="btn btn-primary" href="#sec0">처음으로 돌아가기</a>
+      <a class="btn btn-ghost" href="#">함께하기 / 후원 안내</a>
+    </div>
+    <p class="src-note reveal d2">데이터 출처: 한국보건사회연구원 「청년의 고립·은둔 실태조사」, 국무조정실 「청년의 삶 실태조사」(2022·2024), 서울시 「고립·은둔 청년 실태조사」(2022). 비율 수치는 서울시 조사 고립·은둔군(n=486) 기준입니다.</p>
+  </section>
+
+</main>
+
+<button id="replay">↺ 인트로 다시 보기</button>
+
+<div id="tweaks-root"></div>
+
+<script src="image-slot.js"></script>
+<script src="door.js"></script>
+<script src="charts.js"></script>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks.jsx"></script>
+</body>
+</html>
